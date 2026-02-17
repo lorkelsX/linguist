@@ -1,0 +1,336 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrap {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Montserrat;
+}
+
+.header {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 100px;
+    background-color: #e6e4e4;
+    border-bottom: 2px solid #e3e0e0;
+    position: relative;
+    z-index: 10; /* Хедер завжди зверху */
+    gap: 10px;
+}
+
+.link{
+    font-weight: 300;
+    margin: 0 20px;
+    font-size: 30px;
+    text-decoration: none;
+    color: #000;
+}
+
+.lang {
+    cursor: pointer;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.logoContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 35px;
+}
+
+.logoContainer img {
+    width: 64px;
+}
+
+.lang img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    border-radius: 50%;
+}
+
+.homeContainer {
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #d5d2d2;
+    position: relative;
+    z-index: 12; 
+}
+
+.langAndTextContainer {
+    width: 1000px;
+    height: 700px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 5; /* Контент вище за хвилі */
+}
+
+.langContainer {
+    width: 700px;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    z-index: 11;
+}
+
+.vertical {
+    height: 700px;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+.textContainer {
+    height: 400px;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+p {
+    font-size: 30px;
+}
+
+h1 {
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+
+.top {
+    position: relative;
+    top: 30px;
+}
+
+.left {
+    position: relative;
+    left: 30px;
+}
+
+.right {
+    position: relative;
+    left: -30px;
+}
+
+.down {
+    position: relative;
+    top: -30px;
+}
+.darkPrimary{
+    background-color: #161616 !important;
+    color: #fff;
+}
+.darkSecondary{
+    background-color: #313131;
+    color: #fff;
+    border-bottom: 2px solid  #4b4a4a;
+}
+.whiteColor{
+    color: #fff;
+}
+.waveDarkTheme{
+    fill: #4b4a4a;
+
+}
+.about {
+    width: 100%;
+    min-height: 50vh;
+    background-color: #d5d2d2;
+    position: relative;
+    padding-bottom: 0;
+    z-index: 2; /* Контент about вище за хвилі */
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Хвиля внизу homeContainer */
+.homeContainer .wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 500px;
+    pointer-events: none;
+    z-index: 1; /* Хвиля найнижче */
+}
+
+/* Хвиля зверху about */
+.about .wave-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 400px;
+    pointer-events: none;
+    z-index: 1; /* Хвиля найнижче */
+}
+
+/* Хвиля внизу about */
+.about .wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 450px;
+    pointer-events: none;
+    z-index: 1; /* Хвиля найнижче */
+}
+.textAbout{
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-top: 30px;
+    flex-direction: column;
+    width: 50%;
+
+
+}
+.header i {
+    font-size: 50px;
+    cursor: pointer;
+}
+.footer{
+    width: 100%;
+    min-height: 5vh;
+    display: flex;
+    border-top: 2px solid #bebcbc;
+    margin-top: 30px;
+    position: relative;
+    z-index: 2;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+.footerTextContainer{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    width: 50%;
+    gap: 10px;
+}
+.footerLogo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.footerLogo img {
+    width: 48px;
+    height: 48px;
+}
+.footerLogo span{
+    font-size: 50px;
+}
+.footerNavAndContacts{
+    display: flex;
+    width: 50%;
+}
+.footerNav{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    width: 50%;
+    gap: 10px;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 50%;
+    height: 100%;
+    gap: 10px;
+}
+.contacts i {
+    font-size: 30px;
+}
+
+@media screen and (max-width: 1100px) {
+    .header .nav a {
+        font-size: 25px;
+    }
+    .logoContainer img {
+        width: 48px;
+    }
+    .lang {
+        width: 75px;
+        height: 75px;
+    }
+    .langContainer {
+        width: 500px;
+    }
+    .langAndTextContainer {
+        width: 900px;
+        height: 500px;
+    }
+    p {
+        font-size: 20px;
+    }
+    .vertical {
+        height: 500px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header .nav a {
+        font-size: 15px;
+    }
+    .logoContainer img {
+        width: 20px;
+    }
+    .logoContainer {
+        font-size: 15px;
+    }
+    .lang {
+        width: 60px;
+        height: 60px;
+    }
+    .textContainer {
+        width: 400px;
+    }
+    .langAndTextContainer {
+        width: 800px;
+        height: 400px;
+    }
+    .vertical {
+        height: 400px;
+    }
+    .langContainer {
+        width: 400px;
+    }
+    p {
+        font-size: 15px;
+    }
+    h1 {
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+}
